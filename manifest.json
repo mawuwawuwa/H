@@ -1,0 +1,14 @@
+{
+  "name": "2030",
+  "short_name": "2030",
+  "description": "Personal finance, goals, savings & notes — synced in real time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8fb",
+  "theme_color": "#10b981",
+  "icons": [
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
